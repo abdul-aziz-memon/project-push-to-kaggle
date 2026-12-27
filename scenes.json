@@ -1,0 +1,54 @@
+{
+  "style_anchor": "photorealistic cinematic film still, 35mm lens, natural lighting, realistic skin texture, shallow depth of field",
+  "negative_prompt": "cartoon, anime, 2D illustration, cel shading, painting, CGI look, plastic skin, distorted face, extra limbs, flicker, jitter, watermark",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "role": "house_far",
+      "character": null,
+      "ref_image_url": "assets/house_far.jpg",
+      "prompt": "wide establishing shot of a weathered stone cottage on a grassy hill at golden hour, warm glowing windows, light chimney smoke",
+      "motion_prompt": "slow camera push-in toward the stone cottage, gentle chimney smoke rising, warm golden light",
+      "seed": 11,
+      "width": 640,
+      "height": 480,
+      "steps": 4
+    },
+    {
+      "id": "scene_02",
+      "role": "house_near",
+      "character": null,
+      "ref_image_url": "assets/house_near.jpg",
+      "prompt": "medium shot of the front porch and wooden mailbox of the stone cottage, laundry line gently swaying, green bushes, afternoon sunlight",
+      "motion_prompt": "subtle breeze moving the laundry line and bushes, steady medium camera",
+      "seed": 22,
+      "width": 640,
+      "height": 480,
+      "steps": 4
+    },
+    {
+      "id": "scene_03",
+      "role": "hero_back",
+      "character": "hero",
+      "ref_image_url": "assets/hero_back.jpg",
+      "prompt": "back view of a young man standing on a dirt path looking toward a stone cottage in the distance, dark teal hoodie, flowing red scarf",
+      "motion_prompt": "character stands on the path as the red scarf flutters gently, slow camera drift",
+      "seed": 33,
+      "width": 640,
+      "height": 480,
+      "steps": 4
+    },
+    {
+      "id": "scene_04",
+      "role": "hero_front",
+      "character": "hero",
+      "ref_image_url": "assets/hero_front.jpg",
+      "prompt": "front medium portrait of a young man standing outside a stone cottage, dark teal hoodie, red scarf, hands on hips, calm slight smile",
+      "motion_prompt": "character blinks and breathes naturally with subtle head nod, steady framing",
+      "seed": 44,
+      "width": 640,
+      "height": 480,
+      "steps": 4
+    }
+  ]
+}
